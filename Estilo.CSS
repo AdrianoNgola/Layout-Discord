@@ -1,0 +1,427 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Open-Sans;
+}
+
+@font-face {
+    font-family: Open-Sans;
+    src: url("./font/Luckiest_Guy_Open_Sans/OpenSans-VariableFont_wdth\,wght.ttf");
+}
+
+@font-face {
+        font-family:Luckiest Guy;
+        src: url("../font/Luckiest_Guy/LuckiestGuy-Regular.ttf");
+      }
+
+/*Inicio da estilização do header*/
+
+header{
+    text-align: center;
+    width: 112vw;
+    height: 505px;
+    background-image: url(./image/Header\ Background.png);
+    background-size: cover;
+    background-position: center;
+    border-top: solid 1px blue;
+    color: white;
+
+}
+
+#Conteiner{
+    width: 96vw;
+    height: 366px;
+    margin-top: 69px;
+    padding: 24px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+header h1{
+    width: 278px;
+    font-family:Luckiest Guy;
+    
+}
+
+header p{
+    font-size: 16px;
+}
+
+#BTNS{
+    width: 380px;
+    height: 122px;
+    text-align: center;
+   
+}
+
+
+
+#btn-Baixar{
+    width: 376px;
+    height: 44px;
+    margin-bottom: 16px;
+    padding-top: 10px;
+    border-radius: 28px;
+    background-color: white;
+    color: black;
+    
+}
+
+#btn-Navegador{
+    width: 376px;
+    height: 44px;
+    padding-top: 14px;
+    border-radius: 28px;
+    background-color: black;
+    color: white;
+}
+
+/*Fim da estilização do header*/
+
+
+/*Inicio da estilização do main*/
+
+#section-1{
+    width: 112vw;
+    height: 573px;
+    padding: 24px;
+    text-align: center;
+    
+}
+
+#section-1 img{
+    width: 379px;
+    height: 252px;
+    
+    
+    
+}
+
+#section-1 h3{
+    text-align: left;
+    width: 330px;
+    margin:18px;
+    font-size: 24px;
+    
+}
+
+#section-1 p{
+    text-align: left;
+    font-size: 16px;
+    
+}
+
+
+#section-2{
+    width: 112vw;
+    height: 507px;
+    padding: 24px;
+    text-align: center;
+    background-color: #F6F6F6;
+    
+}
+
+#section-2 img{
+    width: 379px;
+    height: 252px;
+    
+    
+    
+}
+
+#section-2 h3{
+    text-align: left;
+    width: 330px;
+    margin:18px;
+    font-size: 24px;
+    
+}
+
+#section-2 p{
+    text-align: left;
+    font-size: 16px;
+    
+}
+
+
+#section-3{
+    width: 112vw;
+    height: 507px;
+    padding: 24px;
+    text-align: center;
+    
+    
+}
+
+#section-3 img{
+    width: 379px;
+    height: 252px;
+    
+    
+    
+}
+
+#section-3 h3{
+    text-align: left;
+    width: 330px;
+    margin:18px;
+    font-size: 24px;
+    
+}
+
+#section-3 p{
+    text-align: left;
+    font-size: 16px;
+    
+}
+
+
+#section-4{
+    width: 112vw;
+    height: 507px;
+    padding: 24px;
+    text-align: center;
+     background-color: #F6F6F6;
+    
+    
+}
+
+#section-4 img{
+    width: 356px;
+    height: 252px;
+    
+    
+    
+}
+
+#section-4 h2{
+    text-align: left;
+    width: 356px;
+    font-size: 32px;
+    font-family:Luckiest Guy;
+    
+}
+
+#section-4 p{
+    text-align: left;
+    font-size: 16px;
+    
+}
+
+/*Fim da estilização do main*/
+
+/*Inicio da estilização do footer*/
+
+footer{
+    width: 112vw;
+    height: 100px;
+    text-align: center;
+    background-color:#23272A ;
+}
+
+footer img{
+    width: 162px;
+    height: 42px;
+    margin-top: 30px;
+}
+
+
+
+/*Fim da estilização do footer*/
+
+@media screen and (min-width: 746px) {
+   
+    header{
+    width: 100%;
+    text-align: center;
+    
+
+    }
+
+
+
+   #Conteiner{
+  
+    text-align: center;
+    align-items: center;
+  
+    
+    }
+
+   header h1{
+    width: 313px;
+        font-size: 56px;
+   }
+
+   header p{
+    width: 757px;
+    font-size: 16px;
+}
+
+   
+   
+    #BTNS{
+    width: 502px;
+    height: 44px;
+    text-align: center;
+    display: flex;
+    gap: 8px;
+    
+    }
+
+    #btn-Baixar{
+        width: 205px;
+        padding-top: 10px;
+        border-radius: 28px;
+        background-color: white;
+        color: black;
+    
+    }
+
+    #btn-Navegador{
+        width: 281px;
+        padding-top: 10px;
+        border-radius: 28px;
+        background-color: black;
+        color: white;
+        
+    }
+
+
+    #section-1{
+        width: 100%;
+        display: flex;
+        
+
+    
+    }
+
+    #section-1 img{
+        width: 607px;
+        height: 394px;
+        
+
+    
+    }
+
+    #section-1 div{
+        width: 348px;
+        height: 398px;
+        
+
+    
+    }
+
+    #section-1 h3{
+        width: 329px;
+        font-size: 40px;
+       
+    
+    }
+
+    #section-2{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: row-reverse;
+
+    
+    }
+
+     #section-2 img{
+        width: 607px;
+        height: 394px;
+        
+
+    
+    }
+
+    #section-2 div{
+        width: 351px;
+        height: 234px;
+        
+
+    
+    }
+
+    #section-2 h3{
+        width: 329px;
+        font-size: 40px;
+        
+    
+    }
+
+    #section-3{
+        width: 100%;
+        display: flex;
+        align-items: center;
+
+    
+    }
+
+     #section-3 img{
+        width: 607px;
+        height: 394px;
+        
+
+    
+    }
+
+    #section-3 div{
+        width: 351px;
+        height: 260px;
+        
+
+    
+    }
+
+    #section-3 h3{
+        width: 329px;
+        font-size: 40px;
+       
+    
+    }
+
+    #section-4{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+       
+
+    
+    }
+
+     #section-4 img{
+        width: 607px;
+        height: 394px;
+        padding-bottom: 54px;
+         
+    }
+
+    #section-4 p{
+        text-align: center;
+         
+    }
+
+
+    #section-4 h2{
+        width: 608px;
+        font-size: 40px;
+        text-align: center;
+        
+    
+    }
+
+    footer{
+        width: 100%;
+
+    
+    }
+
+
+
+}
